@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6524","Handling I frame","chromium","2026-12-07","passed","2026-12-07","","IFrame.spec.ts","",""
+"","1738","test","chromium","2026-12-07","passed","2026-12-07","","codegensample.spec.ts","",""
+"","14240","Handling mutiframes","chromium","2026-12-07","passed","2026-12-07","","Multiframes.spec.ts","",""

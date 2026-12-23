@@ -1,0 +1,29 @@
+{
+  "name": "playwright_demo_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test-runner": "npx playwright test --ui",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report",
+    "test:allure": "npx allure generate allure-results --clean -o allure-report && npx allure open allure-report",
+    "Calender-test": "npx playwright test tests/calender1.spec.ts",
+    "smoke": "npx playwright test --grep @smoke",
+    "regression": "npx playwright test --grep @regression",
+    "smoke-regression": "npx playwright test --grep \"@smoke|@regression\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

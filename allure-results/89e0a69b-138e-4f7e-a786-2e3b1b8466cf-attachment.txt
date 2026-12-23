@@ -1,0 +1,6 @@
+5
+locator('#peopleTable tbody').locator('tr').nth(1)
+locator('#peopleTable tbody').locator('tr').nth(2)
+locator('#peopleTable tbody').locator('tr').nth(3)
+locator('#peopleTable tbody').locator('tr').nth(4)
+locator('#peopleTable tbody').locator('tr').nth(5)

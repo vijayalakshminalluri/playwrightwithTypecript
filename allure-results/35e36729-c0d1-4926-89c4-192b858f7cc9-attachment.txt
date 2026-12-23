@@ -1,0 +1,3 @@
+[
+  '\tOrimira\tOzarkevich\t38\torimira.ozarkevich@example.com\tBlagovishchenske\tUkraine'
+]
